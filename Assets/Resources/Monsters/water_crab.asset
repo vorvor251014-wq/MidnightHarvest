@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac765f5b6dca150408713d1abdad9a02, type: 3}
+  m_Name: water_crab
+  m_EditorClassIdentifier: ChromaDemo.Runtime::ChromaDemo.MonsterDefinition
+  id: water_crab
+  displayName: Water Crab
+  description: An armored crab that sprays a cone of water.
+  kind: 3
+  skill: 3
+  baseHp: 14
+  hpPerLevel: 3
+  baseDamage: 7
+  damagePerLevel: 1
+  moveSpeed: 1.6
+  attackRange: 5
+  attackIntervalSeconds: 2.4
+  windupSeconds: 0.6
+  aggroRange: 6
+  leashRange: 5.5
+  dropPart: 3
+  dropMin: 1
+  dropMax: 2
+  dropChance: 0.75

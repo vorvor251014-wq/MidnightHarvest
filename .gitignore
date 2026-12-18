@@ -1,0 +1,52 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+TestResults*/
+TestResults-*.xml
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.tmp
+*.tmp.*
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+.vs/
+.idea/
+.vscode/
+
+# Local working folders (not part of the game source)
+/Backups/
+/AudioPreview/
+/TestResults/
+/Screenshots/
+/ArtSource/
+/.agents/
+/.claude/
+/.cindy/
+/.superpowers/
+
+# Third-party asset from Unity Asset Store (Supercyan - Free Forest Sample).
+# Its raw files are NOT redistributed: the Asset Store EULA allows shipping them only
+# as part of builds. Import the free pack from the Asset Store (see docs/CREDITS.md)
+# if you clone the project and want the forest decorations to render.
+/Assets/Supercyan Free Forest Sample/

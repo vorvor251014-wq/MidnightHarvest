@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac765f5b6dca150408713d1abdad9a02, type: 3}
+  m_Name: royal_warden
+  m_EditorClassIdentifier: ChromaDemo.Runtime::ChromaDemo.MonsterDefinition
+  id: royal_warden
+  displayName: Royal Warden
+  description: The cursed warden of the royal altar on floor 5.
+  kind: 4
+  skill: 4
+  baseHp: 120
+  hpPerLevel: 0
+  baseDamage: 10
+  damagePerLevel: 1
+  moveSpeed: 2.2
+  attackRange: 2.8
+  attackIntervalSeconds: 2.2
+  windupSeconds: 0.5
+  aggroRange: 8
+  leashRange: 6.5
+  dropPart: 4
+  dropMin: 1
+  dropMax: 2
+  dropChance: 1

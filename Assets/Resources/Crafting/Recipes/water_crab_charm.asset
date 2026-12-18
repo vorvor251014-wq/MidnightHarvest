@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df01649b61ed65346a7ac6aa02b2b4ae, type: 3}
+  m_Name: water_crab_charm
+  m_EditorClassIdentifier: ChromaDemo.Runtime::ChromaDemo.RecipeDefinition
+  id: water_crab_charm
+  displayName: Water Crab Charm
+  description: A crab-shell charm whose spray breaks monster parts into fertilizer.
+  outputKind: 1
+  outputItemId: water_crab_charm
+  outputCount: 1
+  ingredients:
+  - Kind: 1
+    Part: 3
+    Count: 3
+  - Kind: 2
+    Part: 0
+    Count: 2
