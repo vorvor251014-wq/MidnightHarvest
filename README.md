@@ -79,6 +79,11 @@ build ที่ปล่อยในหน้า Releases เป็น build ข
 
 `Library/`, `Temp/`, `Logs/`, `UserSettings/`, `Builds/`, `Backups/`, `Screenshots/`, `AudioPreview/`, `TestResults/`, `Assets/Supercyan Free Forest Sample/`
 
+## License
+
+โค้ดของโปรเจกต์นี้อยู่ภายใต้ **[MIT License](LICENSE)** — ใช้/แก้/ต่อยอดได้ (ดูเงื่อนไขในไฟล์)
+ยกเว้น third-party assets (เช่น Supercyan Forest pack) ที่อยู่ภายใต้เงื่อนไขของเจ้าของเดิม
+
 ## Credits
 
 - ดีไซน์/โปรแกรม/อาร์ต/เสียง: ทีมพัฒนา Midnight Harvest (Cindy · Dr.animal · lusiO · Belon musk) — ดู [docs/CREDITS.md](docs/CREDITS.md)
